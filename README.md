@@ -22,4 +22,4 @@ I'm happy to collaborate on open source projects, especially in .NET.
  
 ## Contact
  
-[LinkedIn](https://www.linkedin.com/in/) · [nicop.eu](https://nicop.eu)
+[LinkedIn](https://www.linkedin.com/in/nicolapalmieri) · [nicop.eu](https://nicop.eu)
