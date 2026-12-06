@@ -1,6 +1,25 @@
-
-- 👋 Hi, I’m Nicola, aka @n1c0p
-- 👀 I’m interested in .NET Framework, React and Angular Framework, but I love to try almost every programming language!
-- 🌱 I’m currently learning Python and Rust development
-- 💞️ I’m looking to collaborate on some open source projects, especially .NET related ones
-- 📫 How to reach me: https://www.linkedin.com/in/nicolapalmieri/
+# Hi, I'm Nicola 👋
+ 
+IT manager and developer from Abruzzo, Italy. I build and run software for industrial environments, from backend services to infrastructure.
+ 
+## What I work with
+ 
+<img src="https://skillicons.dev/icons?i=cs,dotnet,react,angular,postgres,azure,docker,linux,git,github,python,rust&theme=dark" height="28" alt="Tech stack icons" />
+ 
+- **Backend:** C# / .NET, ASP.NET Core, SignalR
+- **Frontend:** React, Angular
+- **Data:** PostgreSQL, SQL Server
+- **Infra & DevOps:** Azure DevOps, Docker, Windows & Linux
+- **Learning:** Rust (building a small pilot project to learn it)
+ 
+## Featured projects
+ 
+- [**UnitDeck**](https://github.com/n1c0p/UnitDeck): Linux desktop app to manage systemd system and user services (GPL)
+ 
+## Open source
+ 
+I'm happy to collaborate on open source projects, especially in .NET.
+ 
+## Contact
+ 
+[LinkedIn](https://www.linkedin.com/in/) · [nicop.eu](https://nicop.eu)
