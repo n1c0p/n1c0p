@@ -14,7 +14,7 @@ IT manager and developer from Abruzzo, Italy. I build and run software for indus
  
 ## Featured projects
  
-- [**UnitDeck**](https://github.com/n1c0p/UnitDeck): Linux desktop app to manage systemd system and user services (GPL)
+- [**UnitDeck**](https://github.com/n1c0p/UnitDeck): Linux desktop app to manage systemd system and user services · GPLv3 · PyQt6
  
 ## Open source
  
